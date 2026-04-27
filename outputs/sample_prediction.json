@@ -1,0 +1,22 @@
+{
+  "input": {
+    "area_sqft": 1850,
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "location": "Tech Park",
+    "property_age": 6,
+    "parking_spaces": 2,
+    "furnishing": "Semi-Furnished",
+    "city_tier": "Tier 1",
+    "distance_to_metro_km": 3.4,
+    "has_garden": true,
+    "has_security": true
+  },
+  "predicted_price": 3414347.36,
+  "best_model": "Linear Regression",
+  "confidence_range": {
+    "lower": 3193029.83,
+    "upper": 3635664.89
+  },
+  "currency": "INR"
+}
